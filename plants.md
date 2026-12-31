@@ -202,20 +202,82 @@ Percentages are by volume.
 - **Dwarf Meyer Lemon:** Keep the top roots just below the surface, and keep mulch a few inches from the trunk.
 
 ## Cups per Container
-1 gallon = 16 cups. Measure coco coir after it is soaked and fluffed.
+Amounts are in cups unless noted. 1 gallon = 16 cups. Measure coco coir after it is soaked and fluffed.
 
-| Mix | Container (gal) | Plants | Coco Coir | Mushroom Compost | Perlite | Fine Fir Bark | Worm Castings | Total Cups | Azomite | Gypsum |
-| --- | --------------- | ------ | --------- | ---------------- | ------- | ------------- | ------------- | ---------- | ------- | ------ |
-| A | 5 | Jalepeno | 32 | 16 | 12 | 8 | 12 | 80 | 5 tbsp | 5 tsp |
-| A | 10 | Cucumber | 64 | 32 | 24 | 16 | 24 | 160 | 10 tbsp | 10 tsp |
-| A | 15 | Cherry Tomato | 96 | 48 | 36 | 24 | 36 | 240 | 15 tbsp | 15 tsp |
-| B | 3 | Chives, Basil, Parsley, Coriander/Cilantro, Green Onions | 21½ | 9½ | 9½ | 2½ | 5 | 48 | 3 tbsp | 0 |
-| B | 5 | Mint, Dill, Strawberries | 36 | 16 | 16 | 4 | 8 | 80 | 5 tbsp | 0 |
-| C | 3 | Oregano, Thyme, Sage | 14½ | 4¾ | 16¾ | 9½ | 2½ | 48 | 3 tbsp | 0 |
-| C | 5 | Rosemary | 24 | 8 | 28 | 16 | 4 | 80 | 5 tbsp | 0 |
-| D | 3 | Arugula | 24 | 7¼ | 9½ | 0 | 7¼ | 48 | 3 tbsp | 0 |
-| D | 5 | Lettuce, Swiss Chard, Kale | 40 | 12 | 16 | 0 | 12 | 80 | 5 tbsp | 0 |
-| E | 15 | Dwarf Meyer Lemon | 72 | 24 | 60 | 60 | 24 | 240 | 15 tbsp | 0 |
+### A Mix Vegetables
+
+- **5 gal:** Jalepeno
+- **10 gal:** Cucumber
+- **15 gal:** Cherry Tomato
+
+| Ingredient | 5 gal | 10 gal | 15 gal |
+| --- | --- | --- | --- |
+| Coco Coir | 32 | 64 | 96 |
+| Mushroom Compost | 16 | 32 | 48 |
+| Perlite | 12 | 24 | 36 |
+| Fine Fir Bark | 8 | 16 | 24 |
+| Worm Castings | 12 | 24 | 36 |
+| **Total Cups** | 80 | 160 | 240 |
+| Azomite | 5 tbsp | 10 tbsp | 15 tbsp |
+| Gypsum | 5 tsp | 10 tsp | 15 tsp |
+
+### B Mix Herbs
+
+- **3 gal:** Chives, Basil, Parsley, Coriander/Cilantro, Green Onions
+- **5 gal:** Mint, Dill, Strawberries
+
+| Ingredient | 3 gal | 5 gal |
+| --- | --- | --- |
+| Coco Coir | 21½ | 36 |
+| Mushroom Compost | 9½ | 16 |
+| Perlite | 9½ | 16 |
+| Fine Fir Bark | 2½ | 4 |
+| Worm Castings | 5 | 8 |
+| **Total Cups** | 48 | 80 |
+| Azomite | 3 tbsp | 5 tbsp |
+
+### C Mix Mediterranean
+
+- **3 gal:** Oregano, Thyme, Sage
+- **5 gal:** Rosemary
+
+| Ingredient | 3 gal | 5 gal |
+| --- | --- | --- |
+| Coco Coir | 14½ | 24 |
+| Mushroom Compost | 4¾ | 8 |
+| Perlite | 16¾ | 28 |
+| Fine Fir Bark | 9½ | 16 |
+| Worm Castings | 2½ | 4 |
+| **Total Cups** | 48 | 80 |
+| Azomite | 3 tbsp | 5 tbsp |
+
+### D Mix Leafy Greens
+
+- **3 gal:** Arugula
+- **5 gal:** Lettuce, Swiss Chard, Kale
+
+| Ingredient | 3 gal | 5 gal |
+| --- | --- | --- |
+| Coco Coir | 24 | 40 |
+| Mushroom Compost | 7¼ | 12 |
+| Perlite | 9½ | 16 |
+| Worm Castings | 7¼ | 12 |
+| **Total Cups** | 48 | 80 |
+| Azomite | 3 tbsp | 5 tbsp |
+
+### E Mix Citrus
+
+- **15 gal:** Dwarf Meyer Lemon
+
+| Ingredient | 15 gal |
+| --- | --- |
+| Coco Coir | 72 |
+| Mushroom Compost | 24 |
+| Perlite | 60 |
+| Fine Fir Bark | 60 |
+| Worm Castings | 24 |
+| **Total Cups** | 240 |
+| Azomite | 15 tbsp |
 
 ## Soil Ingredients
 - E.B. Stone Orchid Bark FINE Fir Bark
