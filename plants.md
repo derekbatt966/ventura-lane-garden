@@ -121,17 +121,18 @@ Fabric Grow Bags (Smart Pots) of various sizes
 Percentages are by volume.
 
 - A Mix Vegetables
-  - 35% Coco Coir
-  - 25% Mushroom Compost
+  - 40% Coco Coir
+  - 20% Mushroom Compost
   - 15% Perlite
   - 10% Fine Fir Bark
   - 15% Worm Castings
   - Azomite: 1 tbsp per gallon of mix
+  - Gypsum: 1 tsp per gallon of mix
 - B Mix Herbs
-  - 40% Coco Coir
+  - 45% Coco Coir
   - 20% Mushroom Compost
   - 20% Perlite
-  - 10% Fine Fir Bark
+  - 5% Fine Fir Bark
   - 10% Worm Castings
   - Azomite: 1 tbsp per gallon of mix
 - C Mix Mediterranean
@@ -148,26 +149,33 @@ Percentages are by volume.
   - 15% Worm Castings
   - Azomite: 1 tbsp per gallon of mix
 
+**Notes**
+- **Lime:** Don't add it. Mushroom compost is often already alkaline.
+- **Leftover D Mix:** Also works for Parsley and Cilantro.
+- **Seeds:** Start them in a fine, low-nutrient seed-starting mix, or sow into the bag with a thin layer of it on top. Sow Cilantro and Dill directly, since they dislike transplanting.
+- **Mulch:** Cover the top of the soil for Cucumber, the thirstiest plant.
+
 ## Cups per Container
 1 gallon = 16 cups. Measure coco coir after it is soaked and fluffed.
 
-| Mix | Container (gal) | Plants | Coco Coir | Mushroom Compost | Perlite | Fine Fir Bark | Worm Castings | Total Cups | Azomite |
-| --- | --------------- | ------ | --------- | ---------------- | ------- | ------------- | ------------- | ---------- | ------- |
-| A | 5 | Jalepeno | 28 | 20 | 12 | 8 | 12 | 80 | 5 tbsp |
-| A | 10 | Cucumber | 56 | 40 | 24 | 16 | 24 | 160 | 10 tbsp |
-| A | 15 | Cherry Tomato | 84 | 60 | 36 | 24 | 36 | 240 | 15 tbsp |
-| B | 3 | Chives, Basil, Parsley, Coriander/Cilantro | 19 | 9½ | 9½ | 5 | 5 | 48 | 3 tbsp |
-| B | 5 | Mint, Dill | 32 | 16 | 16 | 8 | 8 | 80 | 5 tbsp |
-| C | 3 | Oregano, Thyme, Sage | 14½ | 4¾ | 16¾ | 9½ | 2½ | 48 | 3 tbsp |
-| D | 5 | Lettuce | 40 | 12 | 16 | 0 | 12 | 80 | 5 tbsp |
+| Mix | Container (gal) | Plants | Coco Coir | Mushroom Compost | Perlite | Fine Fir Bark | Worm Castings | Total Cups | Azomite | Gypsum |
+| --- | --------------- | ------ | --------- | ---------------- | ------- | ------------- | ------------- | ---------- | ------- | ------ |
+| A | 5 | Jalepeno | 32 | 16 | 12 | 8 | 12 | 80 | 5 tbsp | 5 tsp |
+| A | 10 | Cucumber | 64 | 32 | 24 | 16 | 24 | 160 | 10 tbsp | 10 tsp |
+| A | 15 | Cherry Tomato | 96 | 48 | 36 | 24 | 36 | 240 | 15 tbsp | 15 tsp |
+| B | 3 | Chives, Basil, Parsley, Coriander/Cilantro | 21½ | 9½ | 9½ | 2½ | 5 | 48 | 3 tbsp | 0 |
+| B | 5 | Mint, Dill | 36 | 16 | 16 | 4 | 8 | 80 | 5 tbsp | 0 |
+| C | 3 | Oregano, Thyme, Sage | 14½ | 4¾ | 16¾ | 9½ | 2½ | 48 | 3 tbsp | 0 |
+| D | 5 | Lettuce | 40 | 12 | 16 | 0 | 12 | 80 | 5 tbsp | 0 |
 
 ## Soil Ingredients
 - E.B. Stone Orchid Bark FINE Fir Bark
 - E.B. Stone Organics Perlite ADMIX
 - Worm Castings
-- Coco Coir
+- Coco Coir (rinsed, low-salt, ideally calcium-buffered)
 - Mushroom Compost
 - DOWN TO EARTH AZOMITE GANULATED TRACE MINERALS
+- Gypsum (A Mix only)
 
 # Amendments
 1. Use prepared soil mix without granular fertilizer
